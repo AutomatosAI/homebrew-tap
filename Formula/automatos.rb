@@ -3,15 +3,15 @@ class Automatos < Formula
 
   desc "Command-line client for driving an Automatos workspace alongside MCP"
   homepage "https://github.com/AutomatosAI/automatos-ai"
-  url "https://files.pythonhosted.org/packages/93/e1/f21eff94b1d86e6ec5daed498bf022f8d307ebdb7a7018a3cbe01558b9e9/automatos_cli-0.7.0.tar.gz"
-  sha256 "aecaa4050eb21704da4683032d21b71c8ab3480611c215ab9980e781326b7fd1"
+  url "https://files.pythonhosted.org/packages/ce/6b/4d2dc1ab19ef94aec1dfdcf231fabc9ae325d8f39c37b435e14902f32170/automatos_cli-0.8.0.tar.gz"
+  sha256 "eba576ad470c5a005d2c445b166c8d617d71dc6519eef42a60bdb17fa23bc1ec"
   license "Apache-2.0"
 
   depends_on "python@3.15"
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "certifi" do
@@ -54,7 +54,7 @@ class Automatos < Formula
   end
 
   test do
-    assert_match "0.7.0", shell_output("#{bin}/automatos --version")
+    assert_match "0.8.0", shell_output("#{bin}/automatos --version")
     assert_match "Usage:", shell_output("#{bin}/automatos --help")
     assert_match "automatos", shell_output("#{bin}/automatos agent-guide")
   end
