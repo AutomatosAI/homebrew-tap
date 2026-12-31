@@ -3,8 +3,8 @@ class Automatos < Formula
 
   desc "Command-line client for driving an Automatos workspace alongside MCP"
   homepage "https://github.com/AutomatosAI/automatos-ai"
-  url "https://files.pythonhosted.org/packages/47/cd/08c9e4bc38616e4625a75d4acea736d0631cc64edb2b005627c83a1d2ef1/automatos_cli-0.9.0.tar.gz"
-  sha256 "1f6a67ae62abedcd2fca7815a0ba82d8c6a01c8fd6e87ddc285af28d8a52ba22"
+  url "https://files.pythonhosted.org/packages/4a/3d/99bb47964dc3f7126b40db4b62d99bdfb21c33f428371a0644d9bff4795f/automatos_cli-0.10.0.tar.gz"
+  sha256 "af0367f7a383163e7a31923576090d05a0c5b00870393dec9d725dc0dd8999d9"
   license "Apache-2.0"
 
   depends_on "python@3.15"
@@ -54,7 +54,7 @@ class Automatos < Formula
   end
 
   test do
-    assert_match "0.9.0", shell_output("#{bin}/automatos --version")
+    assert_match "0.10.0", shell_output("#{bin}/automatos --version")
     assert_match "Usage:", shell_output("#{bin}/automatos --help")
     assert_match "automatos", shell_output("#{bin}/automatos agent-guide")
   end
